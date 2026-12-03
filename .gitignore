@@ -1,0 +1,19 @@
+﻿# Python cache
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data & outputs (keep out of Git)
+data/
+outputs/
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.positron/
