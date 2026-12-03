@@ -1,3 +1,21 @@
+# 📊 Epidemiological Data & Survival Analysis Explorer
+
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://epidataapp-rszmdkhoxaaemdk7y2ybyj.streamlit.app/)
+[![Python](https://img.shields.io/badge/Python-3.11%2B-blue?logo=python)](https://www.python.org/)
+[![Status](https://img.shields.io/badge/Status-Live-success)](#)
+
+An interactive clinical and epidemiological data analysis dashboard featuring **Descriptive Statistics**, **Multivariable Regression Modeling**, and **Kaplan-Meier Survival Analysis**.
+
+---
+
+### 🔗 Live Deployment
+Explore the deployed application live:  
+**[https://epidataapp-rszmdkhoxaaemdk7y2ybyj.streamlit.app/](https://epidataapp-rszmdkhoxaaemdk7y2ybyj.streamlit.app/)**
+
+
+
+
+
 # Epidemiology Data App
 
 A multi-page **Streamlit** application for interactive epidemiology workflows: data inspection, descriptive statistics (prevalence and incidence rates), regression modeling (Logistic and Poisson with person-time offsets), and survival analysis (Kaplan–Meier and Cox Proportional Hazards).
